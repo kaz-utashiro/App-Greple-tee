@@ -171,4 +171,19 @@ subtest 'greple options' => sub {
     like($o, qr/\e\[31mFOO/, '--cm R colors the first filter');
     like($o, qr/\e\[34m<qux/, '--cm B colors the second filter');
 };
+# CJK punctuation is \p{Hangul} by Script_Extensions, but not Hangul
+subtest 'fillup of Japanese and Korean' => sub {
+    require App::Greple::tee;
+    my %text = (
+        "日本語の文章で\n「引用」が行頭に来る\n" => "日本語の文章で「引用」が行頭に来る\n",
+        "これは\n『二重』の\n〈括弧〉の例\n"       => "これは『二重』の〈括弧〉の例\n",
+        "안녕하세요\n세계\n"                     => "안녕하세요 세계\n",
+        "한글\n「인용」\n"                       => "한글 「인용」\n",
+    );
+    for my $in (sort keys %text) {
+        my $out = App::Greple::tee::fillup_block($in);
+        ok($out eq $text{$in}, 'fillup') or diag explain [ $out, $text{$in} ];
+    }
+};
+
 done_testing;

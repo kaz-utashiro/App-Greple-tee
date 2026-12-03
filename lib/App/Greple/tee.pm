@@ -630,10 +630,11 @@ sub finalize {
 
 use Unicode::EastAsianWidth;
 
+# utf8::Hangul is Script_Extensions, which takes CJK punctuation as well
 sub InConcatScript {
     return <<"END";
 +App::Greple::tee::InFullwidth
--utf8::Hangul
+-utf8::Script=Hangul
 END
 }
 
