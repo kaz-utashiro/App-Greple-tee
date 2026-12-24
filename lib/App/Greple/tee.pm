@@ -492,7 +492,7 @@ package App::Greple::tee;
 
 our $VERSION = "2.00_01";
 
-use v5.24;
+use v5.26;
 use warnings;
 use experimental 'refaliasing';
 use List::Util qw(sum);

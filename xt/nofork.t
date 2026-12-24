@@ -13,11 +13,6 @@ $opt{count} //= 100;
 use lib './t';
 use Util;
 
-BEGIN {
-    eval { require App::ansifold }
-	or plan skip_all => 'App::ansifold not installed';
-}
-
 $ENV{HOME} = File::Spec->rel2abs('t/home');
 $ENV{NO_COLOR} = '1';
 

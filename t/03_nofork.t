@@ -8,8 +8,6 @@ use open IO => ':utf8';
 use lib './t';
 use Util;
 
-my $has_ansifold = eval { require App::ansifold; 1 };
-
 $ENV{HOME} = File::Spec->rel2abs('t/home');
 $ENV{NO_COLOR} = '1';
 
@@ -18,9 +16,7 @@ my $sample = 't/SAMPLE.txt';
 # Test that nofork (default) and fork (--no-nofork) produce the same result
 # for &function calls.
 
-SKIP: {
-    skip "App::ansifold not installed", 3 unless $has_ansifold;
-
+{
     # &ansifold with --discrete (each match processed individually)
     my $nofork = run(
 	"-Mtee '&ansifold' -w 20 -- " .

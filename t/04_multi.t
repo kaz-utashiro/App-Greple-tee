@@ -92,7 +92,6 @@ subtest 'no trailing newline' => sub {
     is($r->stdout, "<foo\nQUX\n", 'match at EOF without newline (greple adds the final newline itself)');
 };
 subtest '&function filter' => sub {
-    plan skip_all => 'App::ansifold not installed' unless eval { require App::ansifold; 1 };
     my($o) = tee("-Mtee --discrete -E 'foo and qux' '&ansifold' -w4 -- -Mtee -E none $UP -- --filter $IN");
     is($o, "foo only\nqux only\nfoo \nand \nqux\nNONE\n", '&function works per filter');
 };
