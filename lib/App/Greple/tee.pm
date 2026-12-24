@@ -801,7 +801,7 @@ builtin discrete! $discrete
 builtin bulkmode! $bulkmode
 builtin crmode!   $crmode
 builtin fillup!   $fillup
-builtin squeeze   $squeeze
+builtin squeeze!  $squeeze
 builtin nofork!   $nofork
 
 option --tee-each --discrete

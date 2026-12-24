@@ -77,6 +77,8 @@ subtest 'fillup and squeeze per filter' => sub {
     $r = greple('-Mtee', '--discrete', '--squeeze', '-E', '(?s)a\n\n\nb\n', 'cat', '--',
                 '-Mtee', '--discrete', '-E', '(?s)c\n\n\nd\n', 'cat', '--', '--filter')->setstdin("a\n\n\nb\nc\n\n\nd\n")->run;
     is($r->stdout, "a\nb\nc\n\n\nd\n", '--squeeze only for the first filter');
+    $r = greple("-Mtee", "cat", "--", "--squeeze", "--no-squeeze", "--discrete", "--filter", "-E", "(?s)a\\n\\n\\nb\\n")->setstdin("a\n\n\nb\n")->run;
+    is($r->stdout, "a\n\n\nb\n", "--no-squeeze is accepted after --");
 };
 subtest 'overlap and adjacency' => sub {
     my($o) = tee("-Mtee -E 'foo and' $UP -- -Mtee -E 'and qux' $LT -- --filter $IN");
