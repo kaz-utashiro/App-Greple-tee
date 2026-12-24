@@ -9,7 +9,7 @@ App::Greple::tee - 用外部命令结果替换匹配文本的模块
 
 # VERSION
 
-Version 2.00\_01
+Version 2.01
 
 # DESCRIPTION
 

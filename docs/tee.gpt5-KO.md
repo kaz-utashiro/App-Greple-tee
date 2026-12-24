@@ -9,7 +9,7 @@ App::Greple::tee - 외부 명령 결과로 일치한 텍스트를 대체하는 �
 
 # VERSION
 
-Version 2.00\_01
+Version 2.01
 
 # DESCRIPTION
 

@@ -11,7 +11,7 @@ App::Greple::tee - マッチしたテキストを外部コマンドの結果で�
 
 =head1 VERSION
 
-Version 2.00_01
+Version 2.01
 
 =head1 DESCRIPTION
 

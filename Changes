@@ -2,6 +2,15 @@ Revision history for Perl extension App-Greple-tee
 
 {{$NEXT}}
 
+2.01 2026-12-24T08:43:48Z
+
+    - --fillup joins a line which starts with CJK punctuation, such as an
+      opening bracket, without a space
+    - Accept --no-squeeze after "--", as other mode options
+    - Require App::ansifold 1.43, so that &ansifold is always available
+    - Require Perl 5.26, which App::ansifold needs
+    - Require App::Greple 10.06, Command::Run 1.06 and Getopt::EX 4.00
+
 2.00_01 2026-11-28T14:20:29Z
 
     - A command which takes "--" itself can be given, with a word of

@@ -11,7 +11,7 @@ App::Greple::tee - module to replace matched text by the external command result
 
 =head1 VERSION
 
-Version 2.00_01
+Version 2.01
 
 =head1 DESCRIPTION
 
@@ -490,7 +490,7 @@ it under the same terms as Perl itself.
 
 package App::Greple::tee;
 
-our $VERSION = "2.00_01";
+our $VERSION = "2.01";
 
 use v5.26;
 use warnings;

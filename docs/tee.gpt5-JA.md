@@ -9,7 +9,7 @@ App::Greple::tee - マッチしたテキストを外部コマンドの結果で�
 
 # VERSION
 
-Version 2.00\_01
+Version 2.01
 
 # DESCRIPTION
 
