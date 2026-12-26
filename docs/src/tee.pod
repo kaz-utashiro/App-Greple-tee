@@ -289,8 +289,8 @@ escaped.
 Suppose there is a module whose B<default> option includes a new
 form B<-Mtee>.  If it is loaded before a B<-Mtee> which is followed by
 another module, as in C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>, the
-patterns are lost.  This is detected as an error ("passed twice or
-lost").  Load such a module after B<-Mtee>.
+patterns are lost.  This is detected as an error (C<passed twice or
+lost>).  Load such a module after B<-Mtee>.
 
 =back
 

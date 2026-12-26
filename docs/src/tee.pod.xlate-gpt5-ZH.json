@@ -5,7 +5,7 @@
    ],
    [
       "Greple's B<-Mtee> module sends the matched parts of the text to the given filter command, and replaces them with the result of the command. The idea is derived from the command called B<teip>. It is like passing only a part of the data through an external filter command.\n",
-      "Greple 的 B<-Mtee> 模块将匹配到的文本片段发送给指定的过滤命令，并用该命令的结果替换。这个想法源自名为 B<teip> 的命令。它就像把部分数据旁路到外部过滤命令。\n"
+      "Greple 的 B<-Mtee> 模块将文本中匹配到的部分发送给指定的过滤命令，并用命令的结果替换它们。该思路源自名为 B<teip> 的命令。这就像只将部分数据传递给外部过滤命令。\n"
    ],
    [
       "The filter command follows the module declaration (C<-Mtee>) and ends with two dashes (C<-->). For example, the next command calls the C<tr> command with the arguments C<a-z A-Z> for the matched words in the data.\n",
@@ -17,7 +17,7 @@
    ],
    [
       "By default, the command is executed as a single process, and all the matched data is sent to it together. If the matched text does not end with a newline, one is added before sending and removed after receiving. Input and output data are mapped line by line, so the number of lines of input and output must be identical.\n",
-      "默认情况下，命令作为单个进程执行，所有匹配到的数据混合后发送到该进程。如果匹配文本不以换行结束，会在发送前补加换行并在接收后去除。输入与输出数据按行对应，因此输入与输出的行数必须相同。\n"
+      "默认情况下，命令作为单个进程执行，所有匹配到的数据会一并发送给它。如果匹配的文本未以换行符结束，则会在发送前添加换行符，并在接收后将其删除。输入和输出数据按行对应，因此输入与输出的行数必须相同。\n"
    ],
    [
       "With the B<--discrete> option, the command is called separately for each matched area. You can see the difference with the following commands.\n",
@@ -184,8 +184,8 @@
       "当另一个模块位于 B<-Mtee> 之后时（C<-Mtee -E PAT cmd -- -Mcolors>），模式会通过该模块的 B<default> 选项传递给 B<greple>，并且选项定义中的扩展（如 C<$ENV{NAME}> 和 C<__PACKAGE__>）会应用于这些模式。它们不会被转义。\n"
    ],
    [
-      "Suppose there is a module whose B<default> option includes a new form B<-Mtee>. If it is loaded before a B<-Mtee> which is followed by another module, as in C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>, the patterns are lost. This is detected as an error (\"passed twice or lost\"). Load such a module after B<-Mtee>.\n",
-      "假设存在某个 B<default> 选项包含新形式 B<-Mtee> 的模块。如果它在 B<-Mtee> 后跟另一个模块之前加载，例如 C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>，模式会丢失。这会被检测为错误（“重复传递或丢失”）。请在 B<-Mtee> 之后加载此类模块。\n"
+      "Suppose there is a module whose B<default> option includes a new form B<-Mtee>. If it is loaded before a B<-Mtee> which is followed by another module, as in C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>, the patterns are lost. This is detected as an error (C<passed twice or lost>). Load such a module after B<-Mtee>.\n",
+      "假设有一个模块，其 B<default> 选项包含新形式的 B<-Mtee>。如果该模块在后接另一模块的 B<-Mtee> 之前加载，例如 C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>，模式会丢失。这会被检测为错误（C<passed twice or lost>）。请在 B<-Mtee> 之后加载此类模块。\n"
    ],
    [
       "Module parameters can be set with the B<Getopt::EX::Config> module using the following syntax:\n",

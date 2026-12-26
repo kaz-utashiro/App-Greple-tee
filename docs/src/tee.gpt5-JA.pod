@@ -212,7 +212,7 @@ B<--cm> はフィルタごとに独立していません。一部のパターン
 
 =item *
 
-B<default> オプションに新形式の B<-Mtee> を含むモジュールが、C<-Mfoo -Mtee -E PAT cmd -- -Mcolors> のように、別のモジュールが続く B<-Mtee> より前に読み込まれると、パターンが失われ、エラー（「passed twice or lost」）として検出されます。モジュールは B<-Mtee> の後に読み込んでください。
+B<default> オプションに新形式の B<-Mtee> を含むモジュールが、C<-Mfoo -Mtee -E PAT cmd -- -Mcolors> のように、別のモジュールが続く B<-Mtee> より前に読み込まれると、パターンが失われ、エラー（C<passed twice or lost>）として検出されます。モジュールは B<-Mtee> の後に読み込んでください。
 
 =back
 

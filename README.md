@@ -233,8 +233,8 @@ escaped.
 - Suppose there is a module whose **default** option includes a new
 form **-Mtee**.  If it is loaded before a **-Mtee** which is followed by
 another module, as in `-Mfoo -Mtee -E PAT cmd -- -Mcolors`, the
-patterns are lost.  This is detected as an error ("passed twice or
-lost").  Load such a module after **-Mtee**.
+patterns are lost.  This is detected as an error (`passed twice or
+lost`).  Load such a module after **-Mtee**.
 
 # CONFIGURATION
 

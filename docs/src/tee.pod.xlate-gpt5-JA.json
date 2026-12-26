@@ -184,8 +184,8 @@
       "別のモジュールが B<-Mtee> に続く場合（C<-Mtee -E PAT cmd -- -Mcolors>）、パターンはモジュールの B<default> オプションを介して B<greple> に渡され、C<$ENV{NAME}> や C<__PACKAGE__> などのオプション定義の展開がそれらに適用されます。これらをエスケープする処理は行われません。\n"
    ],
    [
-      "Suppose there is a module whose B<default> option includes a new form B<-Mtee>. If it is loaded before a B<-Mtee> which is followed by another module, as in C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>, the patterns are lost. This is detected as an error (\"passed twice or lost\"). Load such a module after B<-Mtee>.\n",
-      "B<default> オプションに新形式の B<-Mtee> を含むモジュールが、C<-Mfoo -Mtee -E PAT cmd -- -Mcolors> のように、別のモジュールが続く B<-Mtee> より前に読み込まれると、パターンが失われ、エラー（「passed twice or lost」）として検出されます。モジュールは B<-Mtee> の後に読み込んでください。\n"
+      "Suppose there is a module whose B<default> option includes a new form B<-Mtee>. If it is loaded before a B<-Mtee> which is followed by another module, as in C<-Mfoo -Mtee -E PAT cmd -- -Mcolors>, the patterns are lost. This is detected as an error (C<passed twice or lost>). Load such a module after B<-Mtee>.\n",
+      "B<default> オプションに新形式の B<-Mtee> を含むモジュールが、C<-Mfoo -Mtee -E PAT cmd -- -Mcolors> のように、別のモジュールが続く B<-Mtee> より前に読み込まれると、パターンが失われ、エラー（C<passed twice or lost>）として検出されます。モジュールは B<-Mtee> の後に読み込んでください。\n"
    ],
    [
       "Module parameters can be set with the B<Getopt::EX::Config> module using the following syntax:\n",
